@@ -1,14 +1,10 @@
 package c_fromInterview_leetCode.interviewTask.taskFromInternet;
 
-// Какой результат будет выведен в консоль?
+
 
 public class Task2 {
 
-// Console output:
-// This is abstract class constructor
-// This is demo class constructor
-
-// Сначала выведется конструктор предка, потом конструктор потомка
+    // Какой результат будет выведен в консоль?
 
     abstract static class OurAbstractClass {
 
@@ -26,4 +22,10 @@ public class Task2 {
             OurDemoClass ourDemoClass = new OurDemoClass();
         }
     }
+
+    // Console output:
+// This is abstract class constructor
+// This is demo class constructor
+
+// Сначала выведется конструктор предка, потом конструктор потомка
 }

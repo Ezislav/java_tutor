@@ -12,6 +12,7 @@ public class VectorExample {
 // Синхронизированный: Vector автоматически синхронизирует доступ к своим методам.
 // Наследуется от класса AbstractList и реализует интерфейсы List, RandomAccess.
 // Увеличивается в размере вдвое, если достигнут его текущий размер.
+
     public static void main(String[] args) {
         // Создание Vector
         Vector<String> vector = new Vector<>();

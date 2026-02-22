@@ -4,21 +4,21 @@ import static java.lang.Thread.currentThread;
 
 public class CreateThread extends Thread {
 
-    //Создание потока
+    // Создание потока
     public static void main(String[] args) {
 
-        //1 способ: Наследование от класса Thread
+        // 1 способ: Наследование от класса Thread
         ThreadA threadA = new ThreadA();
         threadA.start(); // Запускает новый поток, который выполнит метод run()
 
-        //2 способ: Реализация интерфейса Runnable
+        // 2 способ: Реализация интерфейса Runnable
         Thread threadB = new Thread(new ThreadB());
         threadB.start(); // Запускает новый поток, который выполнит метод run()
 //        threadB.run(); // Запускает метод run() в текущем потоке
     }
 
-//    Зачем нужен метод run()?
-//
+//    Использовать метод run или start?
+
 //    Метод run() содержит основную логику работы потока.
 //    Вы переопределяете метод run(), чтобы определить, что именно должен делать поток, когда он запускается.
 //    Метод run() выполняется, когда поток начинает свою работу, т.е., когда вызывается метод start().

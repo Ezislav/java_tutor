@@ -104,7 +104,8 @@ public class Stream {
 
         //Основная цель метода peek - это отладка и промежуточный анализ данных в потоке без изменения самих элементов.
 
-                List<String> names = Arrays.asList("Alice", "Bob", "Charlie", "David");
+        List<String> names = Arrays.asList("Alice", "Bob", "Charlie", "David");
+
         List<String> result = names.stream()
                 .filter(name -> name.length() > 4)
                 .peek(name -> System.out.println("Filtering: " + name))

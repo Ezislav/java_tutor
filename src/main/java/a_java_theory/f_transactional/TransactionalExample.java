@@ -29,6 +29,7 @@ public class TransactionalExample {
     public void performAdvancedOperation() {
         // код, который должен выполняться в транзакции с заданным уровнем изоляции и распространения
     }
+
     @Transactional(timeout = 30) // Транзакция будет откатана, если не завершится за 30 секунд
     public void performOperationWithTimeout() {
         // код транзакции

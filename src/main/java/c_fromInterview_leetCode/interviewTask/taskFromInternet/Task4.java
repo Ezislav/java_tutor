@@ -3,10 +3,11 @@ package c_fromInterview_leetCode.interviewTask.taskFromInternet;
 import java.util.Arrays;
 
 //    Напишите функцию, которая принимает на вход массив объектов и возвращает массив имен всех объектов.
+
 public class Task4 {
 
     public static void main(String[] args) {
-        Object[] objects = { new People("andrey"), new People("Igor"), new People("Vanya")};
+        Object[] objects = {new People("Andrey"), new People("Igor"), new People("Vanya")};
         foo(objects);
     }
 

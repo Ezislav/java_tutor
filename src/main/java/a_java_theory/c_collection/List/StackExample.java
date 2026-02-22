@@ -2,9 +2,10 @@ package a_java_theory.c_collection.List;
 
 import java.util.Stack;
 
-//Расширяет класс Vector и добавляет методы для работы со стеком.
-//Работает по принципу LIFO (последний пришел, первый ушел).
-//Предоставляет методы push, pop, peek для работы с элементами стека.
+// Расширяет класс Vector и добавляет методы для работы со стеком.
+// Работает по принципу LIFO (последний пришел, первый ушел).
+// Предоставляет методы push, pop, peek для работы с элементами стека.
+
 public class StackExample {
     public static void main(String[] args) {
 
